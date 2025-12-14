@@ -41,7 +41,7 @@ Projeyi yerel ortamınızda çalıştırmak için:
 
 1. **Repoyu klonlayın:**
    ```bash
-   git clone https://github.com/EminUstun/SuolingoAiStudio.git
+   git clone https://github.com/yldzbeyy/SuolingoAiStudio.git
    cd SuolingoAiStudio
    ```
 
@@ -60,4 +60,4 @@ Projeyi yerel ortamınızda çalıştırmak için:
 
 ## 👨‍💻 Geliştirici
 
-Bu proje **Emin Üstün** tarafından, **Nurettin Şenyer** ve **Ömer DURMUŞ** hocaların danışmanlığında geliştirilmiştir.
+Bu proje **Emre YILDIZ** tarafından, **Nurettin Şenyer** ve **Ömer DURMUŞ** hocaların danışmanlığında geliştirilmiştir.
